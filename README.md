@@ -1,3 +1,7 @@
+## Attacker Flow Diagram
+
+![Actual Attacker Flow](./Actual%20attacker%20flow.png)
+
 # Kali VM Lab Setup
 
 This README provides instructions for setting up and using a lab environment with multiple Kali VMs, including starting services, verifying configurations, and a cheat sheet of exact commands for common operations.
